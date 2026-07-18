@@ -22,4 +22,4 @@ Uma aplicação básica desenvolvida em Python para analisar o sentimento de tex
 ---
 
 ## 💻 Prévia do Site
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://coloque-seu-link-do-render-aqui.com)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://analisador-de-sentimentos-ufn6.onrender.com)
