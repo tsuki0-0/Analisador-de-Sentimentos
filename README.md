@@ -21,11 +21,5 @@ Uma aplicação básica desenvolvida em Python para analisar o sentimento de tex
 
 ---
 
-## 💻 Como executar localmente
-
-Siga os passos abaixo para rodar o projeto no seu próprio computador.
-
-1. Faça o clone deste repositório ou baixe os arquivos.
-2. Abra o terminal na pasta do projeto.
-3. Instale as dependências usando o comando:
-4. bash: pip install -r requirements.txt
+## 💻 Prévia do Site
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://coloque-seu-link-do-render-aqui.com)
